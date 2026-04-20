@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/jituyadav/.claude/skills/**)",
+      "Read(//Users/jituyadav/.claude/skills/create-vm-mumbai/**)",
+      "Read(//Users/jituyadav/.claude/skills/create-vm/**)",
+      "Bash(gcloud --version)",
+      "Bash(gcloud auth *)",
+      "Bash(gcloud config *)"
+    ]
+  }
+}
